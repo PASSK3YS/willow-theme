@@ -1,0 +1,49 @@
+:root {
+  --sn-stylekit-theme-type: light;
+  --sn-stylekit-theme-name: willow;
+  --sn-stylekit-background-color: #f5fbf5;
+  --sn-stylekit-foreground-color: #163c32;
+  --sn-stylekit-border-color: #c4d9ca;
+  --sn-stylekit-shadow-color: #c4d9ca;
+  --sn-stylekit-secondary-background-color: #e4f1e5;
+  --sn-stylekit-secondary-foreground-color: #163c32;
+  --sn-stylekit-secondary-border-color: #c4d9ca;
+  --sn-stylekit-contrast-background-color: #c2dcce;
+  --sn-stylekit-contrast-foreground-color: #163c32;
+  --sn-stylekit-contrast-border-color: #c4d9ca;
+  --sn-stylekit-secondary-contrast-background-color: #c2dcce;
+  --sn-stylekit-secondary-contrast-foreground-color: #163c32;
+  --sn-stylekit-secondary-contrast-border-color: #c4d9ca;
+  --sn-stylekit-editor-background-color: #f5fbf5;
+  --sn-stylekit-editor-foreground-color: #284b40;
+  --sn-stylekit-paragraph-text-color: #284b40;
+  --sn-stylekit-editor-font-family: system-ui, sans-serif;
+  --sn-stylekit-general-border-radius: 5px;
+  --sn-stylekit-info-backdrop-color: #c2dcce;
+  --sn-stylekit-input-border-color: #c4d9ca;
+  --sn-stylekit-input-placeholder-color: #557268;
+  --sn-stylekit-scrollbar-thumb-color: #557268;
+  --sn-stylekit-passive-color-0: #557268;
+  --sn-stylekit-passive-color-1: #557268;
+  --sn-stylekit-passive-color-2: #00664e;
+  --sn-stylekit-passive-color-3: #c4d9ca;
+  --sn-stylekit-passive-color-4: #c2dcce;
+  --sn-stylekit-passive-color-5: #f5fbf5;
+  --sn-stylekit-neutral-color: #284b40;
+  --sn-stylekit-neutral-contrast-color: #ffffff;
+  --sn-stylekit-info-color: #00664e;
+  --sn-stylekit-info-contrast-color: #ffffff;
+  --sn-stylekit-success-color: #15754e;
+  --sn-stylekit-success-contrast-color: #ffffff;
+  --sn-stylekit-warning-color: #995304;
+  --sn-stylekit-warning-contrast-color: #ffffff;
+  --sn-stylekit-danger-color: #b3263b;
+  --sn-stylekit-danger-contrast-color: #ffffff;
+  --navigation-item-selected-background-color: #c2dcce;
+}
+
+#blocks-editor, #plain-editor, textarea#note-text-editor {
+  font-family: var(--sn-stylekit-editor-font-family);
+  font-size: 14px;
+  line-height: 1.65;
+}
